@@ -1,0 +1,13 @@
+Ran 6 tests for src/test/unit/security/AuditManagerV1_AccessControl.t.sol:AuditManagerV1AccessControlTest (Rayls' own test, unmodified)
+[PASS] test_anyone_canReadAuditInfo() (gas: 254147)
+[PASS] test_setAuditInfo_attackerReverts() (gas: 42731)
+[PASS] test_setAuditInfo_ownerReverts() (gas: 43137)
+[PASS] test_setAuditInfo_parentStorageSucceeds() (gas: 227158)
+[PASS] test_setChainInfo_attackerReverts() (gas: 41231)
+[PASS] test_setChainInfo_parentStorageSucceeds() (gas: 180019)
+
+Ran 4 tests for src/test/unit/security/MyAuditKeyValidity.t.sol:MyAuditKeyValidityTest (test I wrote)
+[PASS] test_setAuditInfo_acceptsEmptyCiphertextAndMac() (gas: 210761)
+[PASS] test_setAuditInfo_acceptsEmptyPublicKeyString() (gas: 231110)
+[PASS] test_setAuditInfo_acceptsUnrelatedKeyAndCiphertext() (gas: 300822)
+[PASS] test_setAuditInfo_doesNotReplacePriorRecord() (gas: 426104)
